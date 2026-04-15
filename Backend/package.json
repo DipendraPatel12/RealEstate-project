@@ -1,0 +1,48 @@
+{
+
+  "scripts": {
+
+    "dev": "nodemon app.js",
+
+    "tailwind": "tailwindcss -i ./public/css/input.css -o ./public/css/output.css --watch"
+
+  },
+
+  "dependencies": {
+
+    "bcrypt": "^6.0.0",
+
+    "dotenv": "^17.4.1",
+
+    "ejs": "^5.0.2",
+
+    "express": "^5.2.1",
+
+    "express-ejs-layouts": "^2.5.1",
+
+    "joi": "^18.1.2",
+
+    "jsonwebtoken": "^9.0.3",
+
+    "mysql2": "^3.22.0",
+
+    "sequelize": "^6.37.8"
+
+  },
+
+  "devDependencies": {
+
+    "@tailwindcss/postcss": "^4.2.2",
+
+    "autoprefixer": "^10.5.0",
+
+    "postcss": "^8.5.9",
+
+    "sequelize-cli": "^6.6.5",
+
+    "tailwindcss": "^3.4.19"
+
+  }
+
+}
+
